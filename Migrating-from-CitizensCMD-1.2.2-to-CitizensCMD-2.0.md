@@ -39,12 +39,13 @@ So head over to the [**converter**](https://mattmoreira.me/citizenscmd/converter
 * Click **convert**.  
   _If everything was done correctly it should look something like this:_
   ![](https://i.imgur.com/a6s7sSY.png)
-* Now click on **Click to copy**! _If it doesn't copy everything automatically just select everything and copy it._
+* Now click on **Click to copy**! _If it doesn't copy everything automatically just select everything and copy it._  
   ![](https://i.imgur.com/FTqF4jI.png)
 
 # **4 - Lastly**
 Now that you have the converted version copied, just go do _plugins/CitizensCMD/data_ and open the file **saves.yml** and paste everything in there. Now start the server or if the server is already on just do _/npcmd reload_.  
-If everything was done right everything should be there and ready to use!
+If everything was done right everything should be there and ready to use!  
+_You can now delete the old Saves.yml, Messages.yml and Cooldowns.yml._ _(NOT the ones on the data folder)_
 
 # Known problems
 Due to some limitations there is some commands that may not be copied. If your command contain any { or } it has a chance of not being copied.  
