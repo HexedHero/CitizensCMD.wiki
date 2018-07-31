@@ -3,8 +3,6 @@
 A lot of things changed from the previous version to this one.  
 It was a **complete rewrite** of the plugin, so quite a few things changed.  
 
-**DO NO** run this version on your server without following this guide first.
-
 # **1 - CitizensCMD folder**
 
 When starting the server with the new version you'll notice that 2 folders will be made.  
@@ -38,12 +36,20 @@ So head over to the [**converter**](https://mattmoreira.me/citizenscmd/converter
 ![](https://i.imgur.com/Ah5jabm.png)
 
 * Click on **choose a file..** and select your old **Saves.yml**, remember the old one has a capital _**S**_.
-* Click **convert**.
-If everything was done correctly it should look something like this:
-![](https://i.imgur.com/a6s7sSY.png)
+* Click **convert**.  
+  _If everything was done correctly it should look something like this:_
+  ![](https://i.imgur.com/a6s7sSY.png)
+* Now click on **Click to copy**! _If it doesn't copy everything automatically just select everything and copy it._
+  ![](https://i.imgur.com/FTqF4jI.png)
 
+# **4 - Lastly**
+Now that you have the converted version copied, just go do _plugins/CitizensCMD/data_ and open the file **saves.yml** and paste everything in there. Now start the server or if the server is already on just do _/npcmd reload_.  
+If everything was done right everything should be there and ready to use!
 
-
+# Known problems
+Due to some limitations there is some commands that may not be copied. If your command contain any { or } it has a chance of not being copied.  
+The cooldowns file will be lost, the old one will not work on the new one, so please note which NPCs have one time clicks (_-1_) and re add it yourself on the cooldowns.yml then reload the plugin.  
+If you encounter any issue please open an [issue](https://github.com/ipsk/CitizensCMD/issues) here and let me know!
 
 
 
