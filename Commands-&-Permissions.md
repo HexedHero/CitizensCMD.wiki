@@ -9,7 +9,7 @@
 | [/npcmd list](#list)     |citizenscmd.list | l | Gets the list of commands.            | /npcmd list   |
 | [/npcmd edit](#edit)      |citizenscmd.edit | edit | Edits a command or permission.            | /npcmd edit <cmd\|perm> <left\| right> \<id> <new cmd\|new perm>   |
 | [/npcmd remove](#remove)      |citizenscmd.remove | delete, del, rem| Removes command.            | /npcmd remove <left\|right> \<id>|  
-| [/npcmd reload](#reload)      |citizenscmd.reload| reload | Reloads all files.            | /npcmd reload   |
+| /npcmd reload      |citizenscmd.reload| reload | Reloads all files.            | /npcmd reload   |
 
 `<>` - Required, sometimes either one of the options. Example: <left\|right> either left or right should be used.  
 `[]` - Optional, will work without it.
@@ -24,8 +24,8 @@ Use this to display ingame help. Either `/npcmd` or `/npcmd help`.
 
 # Add
 
-This is the main command to add commands to an NPC.  
 `/npcmd add <console | none | permission | server> <command> [-l]`  
+This is the main command to add commands to an NPC.  
 
 | | |
 |:-------:|:---------------------------------------------|
@@ -58,10 +58,86 @@ CitizensCMD also fully supports [**PlaceholderAPI**](https://www.spigotmc.org/re
 
 # Cooldown
 
+`/npcmd cooldown <time>`
 This command is used to set the cooldown to the NPC, the default value can be set in the _config.yml_.  
 The cooldown must be a number in seconds.
 
+**Example:**  
+`/npcmd cooldown 15` - Will make the cooldown be 15 seconds.  
+![](https://i.imgur.com/JX0M9NB.png)
+
 # Price
 
+`/npcmd price <price>`  
 This command is used to set the price to use the NPC, the default is 0.  
 When an NPC has a price it'll ask the player to confirm the click, so the player don't spend unwanted money.
+
+**To use price vault is required**
+
+**Example:**  
+`/npcmd price 100` - Every click will cost 100$.  
+![](https://i.imgur.com/5M4BA04.png)
+
+The confirmation will either need shift click or not, this can be changed in the _config.yml_.
+
+# List
+
+`/npcmd list`  
+This command display the list of commands, the cooldown and the price set to an NPC.  
+
+**Example:**  
+`/npcmd list`  
+![](https://i.imgur.com/LT6rG0a.png)
+
+# Edit
+
+`/npcmd edit <cmd | perm> <left | right> <id> <new cmd | new perm>`  
+This command allows you to edit the NPC data without needing to go to the file.  
+
+**First argument:**  
+
+| | |
+|:-------:|:---------------------------------------------|
+| **cmd**  | Use this to edit the command. |
+| **perm**  | Use this to edit the perm |
+| | |
+
+**Second argument:**  
+
+| | |
+|:-------:|:---------------------------------------------|
+| **left**  | Use this to edit the command or permission from the left click command. |
+| **right**  | Use this to edit the command or permission from the right click command. |
+| | |
+
+**Third argument:**  
+`<id>` - The ID is the identifier of the command when you do `/npcmd list` for example, on the list above the command `[console] say hello` has the ID `1`.  
+
+**fourth argument:**  
+`<new cmd | new perm>` - This is simply the new command or permission you want to set.
+
+**Examples:**  
+Let's edit the command `[console] say heyllo`.
+`/npcmd edit cmd right 1 heal` - The command now will look like `[console] heal`.  
+Now let's edit the permission.  
+`/npcmd edit perm right 1 essentials.heal` - The command now will look like `[essentials.heal] heal`.
+
+# Remove
+
+`/npcmd remove <left | right> <id>`  
+This command will remove a specific command from the NPC without needing to edit the file.
+
+**First argument:**  
+
+| | |
+|:-------:|:---------------------------------------------|
+| **left**  | Use this to remove the left click command. |
+| **right**  | Use this to remove  the right click command. |
+| | |
+
+**Second argument:**  
+`<id>` - The ID is the identifier of the command when you do `/npcmd list` for example, on the list above the command `[console] say hello` has the ID `1`.
+
+**Example:**  
+`/npcmd remove 1` - This would remove the command `[console] say hello` from above.
+
