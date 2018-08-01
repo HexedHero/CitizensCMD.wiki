@@ -62,6 +62,9 @@ CitizensCMD also fully supports [**PlaceholderAPI**](https://www.spigotmc.org/re
 This command is used to set the cooldown to the NPC, the default value can be set in the _config.yml_.  
 The cooldown must be a number in seconds.
 
+**One time use:**  
+To make the cooldown be a one time use simply set the cooldown to `-1`.
+
 **Example:**  
 `/npcmd cooldown 15` - Will make the cooldown be 15 seconds.  
 ![](https://i.imgur.com/JX0M9NB.png)
