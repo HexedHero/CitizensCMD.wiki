@@ -4,12 +4,12 @@
 |:-----------:|:--------------:|:-----:|:-----------------------------:|:--------:|
 | [/npcmd](#help)      |citizenscmd.help| help  | Displays the help.            | /npcmd   |
 | [/npcmd add](#add)  |citizenscmd.add | add   | Adds a new command to the NPC.| /npcmd add <console\|none\|permission\|server> \<command\> [-l]  |
-| [/npcmd cooldown]() | citizenscmd.cooldown| cd | Sets the cooldown for the NPC.            | /npcmd cooldown <cooldown>   |
-| [/npcmd price]()    |citizenscmd.price | p | Sets the price for the NPC.            | /npcmd price <price>   |
-| [/npcmd list]()     |citizenscmd.list | l | Gets the list of commands.            | /npcmd list   |
-| [/npcmd edit]()      |citizenscmd.edit | edit | Edits a command or permission.            | /npcmd edit <cmd\|perm> <left\| right> \<id> <new cmd\|new perm>   |
-| [/npcmd remove]()      |citizenscmd.remove | delete, del, rem| Removes command.            | /npcmd remove <left\|right> \<id>|  
-| [/npcmd reload]()      |citizenscmd.reload| reload | Reloads all files.            | /npcmd reload   |
+| [/npcmd cooldown](#cooldown) | citizenscmd.cooldown| cd | Sets the cooldown for the NPC.            | /npcmd cooldown <cooldown>   |
+| [/npcmd price](#price)    |citizenscmd.price | p | Sets the price for the NPC.            | /npcmd price <price>   |
+| [/npcmd list](#list)     |citizenscmd.list | l | Gets the list of commands.            | /npcmd list   |
+| [/npcmd edit](#edit)      |citizenscmd.edit | edit | Edits a command or permission.            | /npcmd edit <cmd\|perm> <left\| right> \<id> <new cmd\|new perm>   |
+| [/npcmd remove](#remove)      |citizenscmd.remove | delete, del, rem| Removes command.            | /npcmd remove <left\|right> \<id>|  
+| [/npcmd reload](#reload)      |citizenscmd.reload| reload | Reloads all files.            | /npcmd reload   |
 
 `<>` - Required, sometimes either one of the options. Example: <left\|right> either left or right should be used.  
 `[]` - Optional, will work without it.
@@ -51,3 +51,13 @@ Permission:
 
 Server:  
 `/npcmd add server survival` - This will send the player who clicked to the server `survival`.  
+
+# Cooldown
+
+This command is used to set the cooldown to the NPC, the default value can be set in the _config.yml_.  
+The cooldown must be a number in seconds.
+
+# Price
+
+This command is used to set the price to use the NPC, the default is 0.  
+When an NPC has a price it'll ask the player to confirm the click, so the player don't spend unwanted money.
