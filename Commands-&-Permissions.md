@@ -52,6 +52,10 @@ Permission:
 Server:  
 `/npcmd add server survival` - This will send the player who clicked to the server `survival`.  
 
+**Placeholders:**  
+The two main placeholders that you can use is `%p%` or `%player%` both will be the player clicking on the NPC.  
+CitizensCMD also fully supports [**PlaceholderAPI**](https://www.spigotmc.org/resources/placeholderapi.6245/)'s placeholders.
+
 # Cooldown
 
 This command is used to set the cooldown to the NPC, the default value can be set in the _config.yml_.  
