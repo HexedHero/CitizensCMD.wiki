@@ -12,9 +12,9 @@
 | /npcmd reload      |citizenscmd.reload| reload | Reloads all files.            | /npcmd reload   |
 
 `<>` - Required, sometimes either one of the options. Example: <left\|right> either left or right should be used.  
-`[]` - Optional, will work without it.
-There is two new permissions:
-`citizenscmd.bypass` - Players with this permission will bypass the NPC cooldowns.
+`[]` - Optional, will work without it.  
+There is two new permissions:  
+`citizenscmd.bypass` - Players with this permission will bypass the NPC cooldowns.  
 `citizenscmd.use` - Negate this permission if you don't want a player to use an NPC.
 
 ***
