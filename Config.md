@@ -8,7 +8,7 @@
 # Enables Checking for update.
 check-updates: true
 #
-# Available languages EN, PT, BG, RO, NO
+# Available languages EN, PT, BG, RO, NO, CH
 lang: en
 #
 # The default npc cooldown in seconds
@@ -24,7 +24,7 @@ cooldown-time-display: MEDIUM
 `check updates` - Can be true or false. If false it will not check for updates.  
 _The high timings problem with this function from 1.2.2 has been fixed._
 
-`lang` - Selects the language file to use. Currently supporting _English_, _Portuguese_, _Bulgarian_, _Romanian_ and _Norwegian_.
+`lang` - Selects the language file to use. Currently supporting _English_, _Portuguese_, _Bulgarian_, _Romanian_, _Norwegian_ and _Chinese_.
 
 `default-cooldown` - This will set the default cooldown to add to an NPC when doing the command `/npcmd add`, old commands added before you change this value will not have their cooldown changed.
 
