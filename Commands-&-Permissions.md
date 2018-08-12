@@ -3,7 +3,7 @@
 | Command     | Permission     | Alias | Description                   | Syntax   |
 |:-----------:|:--------------:|:-----:|:-----------------------------:|:--------:|
 | [/npcmd](#help)      |citizenscmd.help| help  | Displays the help.            | /npcmd   |
-| [/npcmd add](#add)  |citizenscmd.add | add   | Adds a new command to the NPC.| /npcmd add <console\|message\|none\|permission\|server> \<command\> [-l]  |
+| [/npcmd add](#add)  |citizenscmd.add | add   | Adds a new command to the NPC.| /npcmd add <console\|message\|none\|permission\|server> \<command\> [-l] [-d] |
 | [/npcmd cooldown](#cooldown) | citizenscmd.cooldown| cd | Sets the cooldown for the NPC.            | /npcmd cooldown <cooldown>   |
 | [/npcmd price](#price)    |citizenscmd.price | p | Sets the price for the NPC.            | /npcmd price <price>   |
 | [/npcmd list](#list)     |citizenscmd.list | l | Gets the list of commands.            | /npcmd list   |
@@ -34,17 +34,23 @@ This is the main command to add commands to an NPC.
 | | |
 |:-------:|:---------------------------------------------|
 | **console**  | The command will be executed from the console |
+| **message**  | Will display a message when you click the NPC |
 | **none**  | No permission will be checked, it'll be just the player's basic permission |
 | **permission**  | A custom permission node, for example `essentials.heal` it'll execute the command with this permission. |
 | **server**  | Use this to change servers. |
 | | |
 
 `<command>` Is the command you want to execute.  
-`[-l]` Is if you want that command to be a left click instead of right click.
+`[-l]` Is if you want that command to be a left click instead of right click.  
+`[-d]` Is if you want to display the NPC name when sending a message.  
 
 **Examples:**  
 Console:  
 `/npcmd add console heal %p%` - This will be executed by the console and heal the player who clicked.  
+The console will run `/heal LichtHund` where LichtHund is the player's name.  
+
+Message:  
+`/npcmd add message heal %p%` - This will be executed by the console and heal the player who clicked.  
 The console will run `/heal LichtHund` where LichtHund is the player's name.  
 
 None:  
