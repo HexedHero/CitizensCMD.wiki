@@ -3,7 +3,7 @@
 | Command     | Permission     | Alias | Description                   | Syntax   |
 |:-----------:|:--------------:|:-----:|:-----------------------------:|:--------:|
 | [/npcmd](#help)      |citizenscmd.help| help  | Displays the help.            | /npcmd   |
-| [/npcmd add](#add)  |citizenscmd.add | add   | Adds a new command to the NPC.| /npcmd add <console\|message\|none\|permission\|server> \<command\> [-l] [-d] |
+| [/npcmd add](#add)  |citizenscmd.add | add   | Adds a new command to the NPC.| /npcmd add <console\|message\|none\|permission\|server> \<command\> [-d] [-l] |
 | [/npcmd cooldown](#cooldown) | citizenscmd.cooldown| cd | Sets the cooldown for the NPC.            | /npcmd cooldown <cooldown>   |
 | [/npcmd price](#price)    |citizenscmd.price | p | Sets the price for the NPC.            | /npcmd price <price>   |
 | [/npcmd list](#list)     |citizenscmd.list | l | Gets the list of commands.            | /npcmd list   |
