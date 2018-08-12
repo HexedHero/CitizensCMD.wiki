@@ -129,6 +129,18 @@ Let's edit the command `[console] say heyllo`.
 Now let's edit the permission.  
 `/npcmd edit perm right 1 essentials.heal` - The command now will look like `[essentials.heal] heal`.
 
+# Sound
+
+`/npcmd sound <sound> [volume] [pitch]`  
+This command will add a sound to the NPC to play when ever you click the NPC.  
+`[volume]` and `[pitch]` are not required, if left empty will be set to 1. Otherwise it should be a number between 0 and 1.  
+To remove the sound simply type `/npcmd sound` with no arguments.  
+
+**Examples:**  
+`/npcmd sound ENTITY_VILLAGER_YES` - Will play the villager noise with 1 as volume and 1 as pitch.  
+`/npcmd sound ENTITY_VILLAGER_YES 0.5` - Will play the villager noise with 0.5 as volume and 1 pitch.  
+`/npcmd sound` - Now the sound was removed and will no longer play anything on clicks.  
+
 # Remove
 
 `/npcmd remove <left | right> <id>`  
