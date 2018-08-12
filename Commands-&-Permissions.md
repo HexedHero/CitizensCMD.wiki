@@ -42,7 +42,7 @@ This is the main command to add commands to an NPC.
 
 `<command>` Is the command you want to execute.  
 `[-l]` Is if you want that command to be a left click instead of right click.  
-`[-d]` Is if you want to display the NPC name when sending a message.  
+`[-d]` Is if you want to display the NPC name when sending a message, if you want to use this use it before the `[-l]`.  
 
 **Examples:**  
 Console:  
@@ -50,8 +50,8 @@ Console:
 The console will run `/heal LichtHund` where LichtHund is the player's name.  
 
 Message:  
-`/npcmd add message heal %p%` - This will be executed by the console and heal the player who clicked.  
-The console will run `/heal LichtHund` where LichtHund is the player's name.  
+`/npcmd add message Hello -d` - This will the message look like `NPC-Name: Hello`.  
+`/npcmd add message Hello` - This will the message look like `Hello`.  
 
 None:  
 `/npcmd add none heal` - This will be just like the player typing `/heal`, so if the player does not have the permission to heal it'll simply display the no permissions message.  
