@@ -3,12 +3,11 @@
 | Command     | Permission     | Alias | Description                   | Syntax   |
 |:-----------:|:--------------:|:-----:|:-----------------------------:|:--------:|
 | [/npcmd](#help)      |citizenscmd.help| help  | Displays the help.            | /npcmd   |
-| [/npcmd add](#add)  |citizenscmd.add | add   | Adds a new command to the NPC.| /npcmd add <console\|message\|none\|permission\|server> \<command\> [-d] [-l] |
+| [/npcmd add](#add)  |citizenscmd.add | add   | Adds a new command to the NPC.| /npcmd add <console\|message\|none\|permission\|server\|sound> \<command\> [-d] [-l] |
 | [/npcmd cooldown](#cooldown) | citizenscmd.cooldown| cd | Sets the cooldown for the NPC.            | /npcmd cooldown <cooldown>   |
 | [/npcmd price](#price)    |citizenscmd.price | p | Sets the price for the NPC.            | /npcmd price <price>   |
 | [/npcmd list](#list)     |citizenscmd.list | l | Gets the list of commands.            | /npcmd list   |
 | [/npcmd edit](#edit)      |citizenscmd.edit | edit | Edits a command or permission.            | /npcmd edit <cmd\|perm> <left\|right> \<id> <new cmd\|new perm>   |
-| [/npcmd sound](#sound) | citizenscmd.sound | sound | Adds sound to NPC click. | /npcmd sound \<sound\> [volume] [pitch]|
 | [/npcmd remove](#remove)      |citizenscmd.remove | delete, del, rem| Removes command.            | /npcmd remove <left\|right> \<id>|  
 | /npcmd reload      |citizenscmd.reload| reload | Reloads all files.            | /npcmd reload   |
 
@@ -38,6 +37,7 @@ This is the main command to add commands to an NPC.
 | **none**  | No permission will be checked, it'll be just the player's basic permission |
 | **permission**  | A custom permission node, for example `essentials.heal` it'll execute the command with this permission. |
 | **server**  | Use this to change servers. |
+| **sound**  | Use this to add sounds to the NPC. |
 | | |
 
 `<command>` Is the command you want to execute.  
@@ -60,7 +60,10 @@ Permission:
 `/npcmd add essentials.heal heal` - This will be run by the player like `heal` but this time it'll add the permission `essentials.heal` to the player execute the command and remove the permission.
 
 Server:  
-`/npcmd add server survival` - This will send the player who clicked to the server `survival`.  
+`/npcmd add server survival` - This will send the player who clicked to the server `survival`. 
+
+Sound:  
+`/npcmd add sound BLOCK_ANVIL_PLACE 1 1` - This will play the sound `BLOCK_ANVIL_PLACE` at `1` volume and `1` pitch.  
 
 **Placeholders:**  
 The two main placeholders that you can use is `%p%` or `%player%` both will be the player clicking on the NPC.  
@@ -133,19 +136,7 @@ This command allows you to edit the NPC data without needing to go to the file.
 Let's edit the command `[console] say heyllo`.
 `/npcmd edit cmd right 1 heal` - The command now will look like `[console] heal`.  
 Now let's edit the permission.  
-`/npcmd edit perm right 1 essentials.heal` - The command now will look like `[essentials.heal] heal`.
-
-# Sound
-
-`/npcmd sound <sound> [volume] [pitch]`  
-This command will add a sound to the NPC to play when ever you click the NPC.  
-`[volume]` and `[pitch]` are not required, if left empty will be set to 1. Otherwise it should be a number between 0 and 1.  
-To remove the sound simply type `/npcmd sound` with no arguments.  
-
-**Examples:**  
-`/npcmd sound ENTITY_VILLAGER_YES` - Will play the villager noise with 1 as volume and 1 as pitch.  
-`/npcmd sound ENTITY_VILLAGER_YES 0.5` - Will play the villager noise with 0.5 as volume and 1 pitch.  
-`/npcmd sound` - Now the sound was removed and will no longer play anything on clicks.  
+`/npcmd edit perm right 1 essentials.heal` - The command now will look like `[essentials.heal] heal`. 
 
 # Remove
 
