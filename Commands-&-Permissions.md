@@ -42,7 +42,7 @@ This is the main command to add commands to an NPC.
 
 `<command>` Is the command you want to execute.  
 `[-l]` Is if you want that command to be a left click instead of right click.  
-`[-d]` Is if you want to display the NPC name when sending a message, if you want to use this use it before the `[-l]`.  
+`[-n]` Is if you want to display the NPC name when sending a message.  
 
 **Examples:**  
 Console:  
