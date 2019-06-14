@@ -3,7 +3,7 @@
 | Command     | Permission     | Alias | Description                   | Syntax   |
 |:-----------:|:--------------:|:-----:|:-----------------------------:|:--------:|
 | [/npcmd](#help)      |citizenscmd.help| help  | Displays the help.            | /npcmd   |
-| [/npcmd add](#add)  |citizenscmd.add | add   | Adds a new command to the NPC.| /npcmd add <console\|message\|none\|permission\|server\|sound> \<command\> [-d] [-l] |
+| [/npcmd add](#add)  |citizenscmd.add | add   | Adds a new command to the NPC.| /npcmd add <console\|message\|none\|permission\|server\|sound> \<command\> [-n] [-l] [-d <delay>] |
 | [/npcmd cooldown](#cooldown) | citizenscmd.cooldown| cd | Sets the cooldown for the NPC.            | /npcmd cooldown <cooldown>   |
 | [/npcmd price](#price)    |citizenscmd.price | p | Sets the price for the NPC.            | /npcmd price <price>   |
 | [/npcmd list](#list)     |citizenscmd.list | l | Gets the list of commands.            | /npcmd list   |
@@ -50,7 +50,7 @@ Console:
 The console will run `/heal LichtHund` where LichtHund is the player's name.  
 
 Message:  
-`/npcmd add message Hello -d` - This will the message look like `NPC-Name: Hello`.  
+`/npcmd add message Hello -n` - This will the message look like `NPC-Name: Hello`.  
 `/npcmd add message Hello` - This will the message look like `Hello`.  
 
 None:  
