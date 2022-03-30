@@ -36,7 +36,7 @@ citizens-check: true
 
 ```
 
-`check updates` - Can be true or false. If false it will not check for updates.  
+`check-updates` - Can be true or false. If false it will not check for updates.  
 _The high timings problem with this function from 1.2.2 has been fixed._
 
 `lang` - Selects the language file to use. Currently supporting _English_, _Portuguese_, _Bulgarian_, _Romanian_, _Norwegian_ and _Chinese_.
