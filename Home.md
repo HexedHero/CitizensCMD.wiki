@@ -2,10 +2,9 @@
 
 # Welcome
 
-Welcome to CitizensCMD guide.
+Welcome to the CitizensCMD wiki.
 
 # Navigation
 
-+ [Migrating from **CitizensCMD-1.2.2** to **CitizensCMD-2.0**](https://github.com/ipsk/CitizensCMD/wiki/Migrating-from-CitizensCMD-1.2.2-to-CitizensCMD-2.0)
-+ [Commands & Permissions](https://github.com/ipsk/CitizensCMD/wiki/Commands-&-Permissions)
-+ [Config](https://github.com/ipsk/CitizensCMD/wiki/Config)
++ [Commands & Permissions](https://github.com/HexedHero/CitizensCMD/wiki/Commands-&-Permissions)
++ [Config](https://github.com/HexedHero/CitizensCMD/wiki/Config)
